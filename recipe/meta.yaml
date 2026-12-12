@@ -3,7 +3,7 @@
 
 package:
   name: r-collapse
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: db3a06162ddc359a8ab8697ae6b4a3761bb64722334532c63868ad56109ece28
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
